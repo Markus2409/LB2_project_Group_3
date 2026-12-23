@@ -1,5 +1,5 @@
 
-# **A Cross-Model Comparison of Secretiory Signal Peptide Prediction Techiques: Von Hijne, SVM, NN**
+# **A Cross-Model Comparison of Secretory Signal Peptide Prediction Techiques: Von Hijne, SVM, NN**
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-1.14-orange?logo=pytorch&logoColor=white)
